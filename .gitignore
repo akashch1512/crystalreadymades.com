@@ -1,1 +1,15 @@
-.venv
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+
+# Build output and archives
+frontend/dist/
+*.zip
+FETCH_HEAD
+
+# OS
+.DS_Store

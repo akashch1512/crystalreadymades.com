@@ -1,0 +1,21 @@
+{
+  "name": "Crystal Readymade Garments",
+  "short_name": "Crystal Readymade",
+  "description": "Everyday clothing and school uniforms from Gulmandi, Chhatrapati Sambhajinagar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e05b7a",
+  "icons": [
+    {
+      "src": "/Logo/Hero_Logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Logo/Hero_Logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
